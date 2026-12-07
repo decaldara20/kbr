@@ -1,0 +1,6 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+pandas>=2.2.0
+pyarrow>=15.0.0
+owlready2>=0.46

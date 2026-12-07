@@ -1,0 +1,219 @@
+{
+  "version": "2.0",
+  "description": "Kamus Pengetahuan Ekstensi KBR Akuarium Air Tawar Ramah Pengguna Awam (Task 1 - Task 5)",
+  "water_sources": [
+    {
+      "id": "Air_PDAM_Langsung",
+      "label": "Air PDAM / PAM Langsung dari Keran (Belum Diendapkan)",
+      "estimated_ph_category": "alkaline",
+      "chlorine_risk": true,
+      "mitigation": "Wajib beri obat anti-klorin (deklorinator) atau endapkan minimal 24 jam dengan aerasi sebelum ikan dimasukkan."
+    },
+    {
+      "id": "Air_PDAM_Endapan",
+      "label": "Air PDAM yang Sudah Diendapkan >= 24 Jam / Diberi Anti-Klorin",
+      "estimated_ph_category": "neutral_alkaline",
+      "chlorine_risk": false,
+      "mitigation": "Aman digunakan sebagai air pengisian awal maupun water change."
+    },
+    {
+      "id": "Air_Sumur_Bor",
+      "label": "Air Sumur / Air Tanah Jernih",
+      "estimated_ph_category": "neutral_alkaline",
+      "chlorine_risk": false,
+      "mitigation": "Aerasi selama beberapa jam sebelum dipakai agar kadar oksigen terlarut meningkat."
+    },
+    {
+      "id": "Air_Galon_RO",
+      "label": "Air Galon Isi Ulang / Air RO / Air Hujan Bersih",
+      "estimated_ph_category": "acidic_soft",
+      "chlorine_risk": false,
+      "mitigation": "Cocok untuk ikan air asam (Discus, Neon Tetra, Udang Caridina), namun tambahkan mineral/karang jahe sedikit jika untuk ikan air basa (Guppy/Molly)."
+    }
+  ],
+  "room_conditions": [
+    {
+      "id": "Ruang_Ber_AC",
+      "label": "Ruangan Ber-AC Rutin (Suhu Sejuk/Dingin 19-23°C)",
+      "estimated_temp_category": "cold",
+      "min_est_temp": 20.0,
+      "max_est_temp": 23.0
+    },
+    {
+      "id": "Ruang_Biasa_Sejuk",
+      "label": "Ruangan Biasa / Teduh Dalam Rumah (25-28°C)",
+      "estimated_temp_category": "tropical_normal",
+      "min_est_temp": 25.0,
+      "max_est_temp": 28.0
+    },
+    {
+      "id": "Ruang_Panas_Matahari",
+      "label": "Ruangan Panas / Terkena Sinar Matahari Langsung (>29°C)",
+      "estimated_temp_category": "hot_sunlight",
+      "min_est_temp": 29.0,
+      "max_est_temp": 33.0
+    }
+  ],
+  "water_observations": [
+    {
+      "id": "Tangki_Baru_Kurang_14_Hari",
+      "label": "Akuarium baru diisi air kurang dari 2 minggu (belum cycling)"
+    },
+    {
+      "id": "Air_Berkabut_Putih",
+      "label": "Air tampak berkabut putih susu (cloudy water)"
+    },
+    {
+      "id": "Air_Bau_Amis_Busuk",
+      "label": "Air tercium bau amis menyengat atau bau busuk"
+    },
+    {
+      "id": "Air_Hijau_Berlumut",
+      "label": "Air berubah hijau pekat atau kaca/batu cepat ditumbuhi lumut"
+    },
+    {
+      "id": "Sisa_Pakan_Menumpuk",
+      "label": "Banyak sisa pakan atau kotoran menumpuk di dasar akuarium"
+    }
+  ],
+  "supporting_equipment": [
+    {
+      "id": "Heater_Akuarium",
+      "class": "Perangkat_Pendukung",
+      "label": "Heater Akuarium Otomatis (Penghangat Air)"
+    },
+    {
+      "id": "Aerator_Airpump",
+      "class": "Perangkat_Pendukung",
+      "label": "Aerator / Pompa Udara & Batu Gelembung"
+    },
+    {
+      "id": "Obat_Anti_Klorin",
+      "class": "Perangkat_Pendukung",
+      "label": "Water Conditioner / Obat Anti-Klorin"
+    },
+    {
+      "id": "Bakteri_Starter",
+      "class": "Perangkat_Pendukung",
+      "label": "Cairan / Bubuk Bakteri Starter Pengurai Amonia"
+    },
+    {
+      "id": "Tanaman_Hidup_HidingSpot",
+      "class": "Dekorasi_Pelindung",
+      "label": "Tanaman Air Hidup & Moss (Pelindung & Penyerap Nitrat)"
+    },
+    {
+      "id": "Goa_Keramik_Shelter",
+      "class": "Dekorasi_Pelindung",
+      "label": "Goa Keramik / Susunan Batu Tempat Bersembunyi"
+    }
+  ],
+  "acclimation_protocols": [
+    {
+      "id": "Metode_Drip_Acclimation",
+      "label": "Metode Tetes Perlahan (Drip Acclimation / Tetesan Bertahap 45-60 Menit)",
+      "duration_minutes": 60,
+      "steps": [
+        "Step 1: Matikan lampu akuarium dan apungkan kantong ikan/udang tertutup di permukaan air selama 15 menit untuk menyamakan suhu.",
+        "Step 2: Pindahkan biota beserta air bawaan toko ke wadah ember bersih.",
+        "Step 3: Teteskan air dari akuarium utama ke wadah secara perlahan (1-2 tetes per detik menggunakan selang kecil/sendok bertahap tiap 10 menit) selama 45-60 menit hingga volume air menjadi 2x lipat.",
+        "Step 4: Serok biota secara perlahan masuk ke akuarium. JANGAN menuang air bekas dari toko ke dalam akuarium utama."
+      ]
+    },
+    {
+      "id": "Metode_Floating_Bag_Bertahap",
+      "label": "Metode Apung Kantong Bertahap (Floating Bag Acclimation 20-30 Menit)",
+      "duration_minutes": 25,
+      "steps": [
+        "Step 1: Matikan lampu akuarium agar ikan baru tidak stres.",
+        "Step 2: Apungkan kantong plastik ikan dalam kondisi tertutup di permukaan air akuarium selama 15 menit untuk menyamakan suhu.",
+        "Step 3: Buka ikatan kantong, lipat bagian atasnya agar tetap mengapung, lalu masukkan setengah gelas air akuarium ke dalam kantong setiap 5 menit (ulang 3 kali).",
+        "Step 4: Serok ikan masuk ke akuarium secara perlahan dan buang air bawaan kantong toko."
+      ]
+    }
+  ],
+  "feed_types": [
+    {
+      "id": "Pelet_Micro_Apung",
+      "label": "Pelet Micro-Granule Apung / Lambat Tenggelam (<1 mm)",
+      "target_diet": "omnivore_carnivore_small",
+      "buoyancy": "floating",
+      "feeding_schedule": "2 kali sehari (pagi & sore), porsi habis dalam maksimal 2 menit."
+    },
+    {
+      "id": "Pelet_Sedang_Apung",
+      "label": "Pelet Apung Ukuran Sedang (1.5 - 3 mm)",
+      "target_diet": "omnivore_carnivore_medium",
+      "buoyancy": "floating",
+      "feeding_schedule": "2 kali sehari, sesuaikan ukuran butiran dengan bukaan mulut ikan."
+    },
+    {
+      "id": "Pakan_Predator_Tinggi_Protein",
+      "label": "Pelet Besar Predator / Pakan Beku-Hidup Tinggi Protein (Udang Kupas, Cacing Beku, Jangkrik)",
+      "target_diet": "carnivore_large",
+      "buoyancy": "floating_sinking",
+      "feeding_schedule": "1-2 kali sehari untuk ikan muda; 1 kali sehari atau selang sehari untuk predator dewasa (>30 cm)."
+    },
+    {
+      "id": "Wafer_Tenggelam_Herbivora",
+      "label": "Algae Wafer / Pelet Tenggelam Berbasis Nabati & Spirulina",
+      "target_diet": "herbivore_bottom",
+      "buoyancy": "sinking",
+      "feeding_schedule": "1 kali sehari menjelang lampu dimatikan agar tidak direbut ikan permukaan."
+    },
+    {
+      "id": "Pelet_Tenggelam_Omnivora",
+      "label": "Sinking Crumble / Pelet Tenggelam Dasar (Untuk Corydoras, Loach, & Udang Hias)",
+      "target_diet": "omnivore_bottom",
+      "buoyancy": "sinking",
+      "feeding_schedule": "1-2 kali sehari dalam porsi kecil agar tidak mengotori dasar tangki."
+    },
+    {
+      "id": "Pelet_Herbivora_Apung",
+      "label": "Pelet Apung Nabati / Spirulina (Untuk Herbivora Lapisan Tengah/Atas)",
+      "target_diet": "herbivore_mid_top",
+      "buoyancy": "floating",
+      "feeding_schedule": "2 kali sehari, dapat diselingi sayuran rebus lunak (bayam/zucchini)."
+    }
+  ],
+  "task4_diagnostics": [
+    {
+      "symptom_id": "Gejala_Tidak_Nafsu_Makan",
+      "label": "Ikan tidak nafsu makan / mogok makan / memuntahkan pakan"
+    },
+    {
+      "symptom_id": "Gejala_Lesu_Bersembunyi_Pojok",
+      "label": "Ikan lesu, diam di dasar, atau terus bersembunyi di pojok"
+    },
+    {
+      "symptom_id": "Gejala_Gesek_Badan_Ke_Dekorasi",
+      "label": "Ikan sering menggesekkan badan ke batu, kayu, atau kaca (flashing)"
+    },
+    {
+      "symptom_id": "Gejala_Insang_Merah_Megap",
+      "label": "Ikan megap-megap di permukaan air atau insang tampak kemerahan"
+    }
+  ],
+  "task5_treatments": [
+    {
+      "id": "Protokol_Terapi_Aman_NonTembaga",
+      "label": "Alur Pengobatan Aman (Bebas Tembaga — Wajib Jika Ada Udang/Keong)",
+      "steps": [
+        "Step 1 (Isolasi): Pindahkan ikan yang bergejala ke wadah karantina terpisah dengan aerasi lembut.",
+        "Step 2 (Persiapan Filter): Jika mengobati di tangki utama, LEPAS media karbon aktif/zeolit dari filter agar obat tidak terserap.",
+        "Step 3 (Pemberian Obat Aman): Gunakan Methylene Blue murni atau Acriflavine HCl sesuai dosis kemasan (JANGAN gunakan obat berbahan Copper/Tembaga).",
+        "Step 4 (Pemulihan): Ganti air 30% setiap 2 hari dengan air endapan suhu sama hingga gejala hilang total."
+      ]
+    },
+    {
+      "id": "Protokol_Perawatan_Luka_Fisik",
+      "label": "Alur Perawatan Luka Fisik / Sirip Sobek Akibat Perkelahian atau Dekorasi",
+      "steps": [
+        "Step 1 (Cek Penyebab): Pisahkan ikan agresif atau angkat dekorasi batu/kayu yang berujung tajam.",
+        "Step 2 (Jaga Kualitas Air): Lakukan ganti air 30% dengan air bersih bebas klorin agar luka tidak terinfeksi bakteri.",
+        "Step 3 (Antiseptik Ringan): Tambahkan Acriflavine HCl atau daun ketapang kering sebagai antiseptik alami (tambahkan garam ikan 1 sdt per 4 liter HANYA jika tidak ada udang/keong/tanaman sensitif).",
+        "Step 4 (Observasi): Pantau pertumbuhan selaput sirip bening selama 5-7 hari."
+      ]
+    }
+  ]
+}
