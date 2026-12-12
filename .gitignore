@@ -1,0 +1,40 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+
+# Database Lokal (jika pakai SQLite)
+*.db
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# IDE & Editor (VS Code / PyCharm)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistem Operasi (Windows & macOS)
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
